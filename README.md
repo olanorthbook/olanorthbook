@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hei, I'm Ola 👋
 
-<!--
-**olanorthbook/olanorthbook** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Founder of **[Northbook](https://northbook.no)** — I help independent hotels grow direct bookings and cut OTA dependency.
 
-Here are some ideas to get you started:
+### What I work on
+- Direct-booking strategy and conversion for boutique and independent hotels
+- SEO and CRO for hotel websites — more qualified traffic, more bookings per visitor
+- Web, paid media, and CRM that actually move the needle on RevPAR
+- Practical use of AI/automation for small hospitality teams
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Currently
+- Building Northbook out of Oslo, Norway
+- Working with hotel clients across the Nordics
+
+### Get in touch
+- 🌐 [northbook.no](https://northbook.no)
+- 💼 [LinkedIn](https://www.linkedin.com/in/ola-thorsen/)
+- ✉️ ola@northbook.no
